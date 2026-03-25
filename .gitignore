@@ -1,5 +1,6 @@
 .venv/
 Explanation.txt
+*.pt
 
 __pycache__/
 *.pyc

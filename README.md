@@ -276,7 +276,7 @@ Transformers_Arch/
 | **Dataset** | **Custom ML Q&A CSV** | **TriviaQA (HuggingFace)** |
 | **Dataset size** | **300 pairs** | **8,449 pairs** |
 | **Vocab size** | **~205** | **5,150** |
-| Parameters | ~476k | larger |
+| Parameters | ~476k | ~15 Million |
 | Dropout | none | 0.1 |
 | Batch size | 1 | 16 |
 | Learning rate | 0.001 | 0.001 |
