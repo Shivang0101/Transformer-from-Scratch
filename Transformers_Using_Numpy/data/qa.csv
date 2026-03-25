@@ -1,0 +1,301 @@
+question,answer
+what is supervised learning,model learns from labeled input output pairs to predict outputs
+what are labeled examples in supervised learning,input output pairs used to train a supervised model
+how does supervised learning train a model,model updates weights to reduce error on labeled training data
+why is labeled data needed for supervised learning,labels provide training signal to update weights toward correct outputs
+what is a supervised learning model,model trained on labeled data to predict output from input
+how does a supervised model predict outputs,model applies learned weights to input to compute output
+why is supervised learning widely used in ml,labeled data allows model to learn direct input output patterns
+what is the training set in supervised learning,labeled data used to train and update model weights
+how does supervised learning reduce training error,model updates weights iteratively to minimize loss on labeled samples
+why is the training signal important in supervised learning,training signal from labels guides weight updates toward correct outputs
+what is unsupervised learning,model learns hidden patterns from data without labeled examples
+how does unsupervised learning find patterns,model learns structure from input data without using labels
+why is unsupervised learning useful for ml,allows model to learn from large unlabeled data sets
+what are clusters in unsupervised learning,groups of similar data points found without labeled examples
+how does unsupervised learning group data,model assigns similar data points to shared cluster without labels
+what is the goal of unsupervised learning,learn hidden structure and patterns in unlabeled training data
+why is unsupervised learning harder than supervised learning,no labels mean no direct error signal to train the model
+how does unsupervised learning use input data,model computes similarity between input points to find patterns
+what is a pattern in unsupervised learning,repeated structure in input data learned without labeled examples
+why is unsupervised learning used without labels,model finds patterns by learning from input data structure alone
+what is a neural network,deep model with stacked layers of connected nodes and weights
+what are the layers of a neural network,stacked sets of connected nodes that learn from input data
+how does a neural network learn from data,model updates weights via gradient descent to reduce training loss
+why is a deep neural network powerful for learning,stacked layers allow model to learn complex nonlinear patterns
+what are weights in a neural network,trainable values that scale input signals between connected nodes
+how does a neural network process input data,input passes forward through each layer applying learned weights
+what is a hidden layer in a neural network,layer between input and output that learns internal representations
+why is gradient descent used to train networks,gradient descent updates weights to minimize loss iteratively
+how does a neural network output predictions,final layer applies learned weights to produce output values
+what is depth in a neural network,count of stacked layers between input and output of model
+what is overfitting,model learns training data too well and fails on new data
+how does overfitting happen in training,model learns noise in training data instead of real patterns
+why is overfitting a problem for models,model performs well on training set but poorly on test data
+what is the sign of overfitting in training,low training loss but high test loss signals overfitting
+how does dropout reduce overfitting,randomly sets node outputs to zero during training to prevent overfitting
+why is overfitting worse in deep neural networks,large weight count in deep model can memorize training data
+how does regularization reduce overfitting in models,regularization adds penalty to loss to reduce large weight values
+what is the training test gap in overfitting,large gap between low training loss and high test loss
+why is overfitting linked to model complexity,high capacity model has enough weights to memorize training labels
+how does train test split detect overfitting,test set loss reveals if model has overfit training data
+what is underfitting,model is too simple to learn patterns from training data
+how does underfitting affect model predictions,model predictions are poor because model did not learn patterns
+why is underfitting a sign of low model capacity,shallow model has too few weights to learn complex patterns
+what is the sign of underfitting in a model,model loss stays high on both training and test data
+how does model depth relate to underfitting,too shallow depth prevents model from learning complex patterns
+why is underfitting bad for model performance,model cannot learn patterns so predictions are low quality
+what is low model capacity in underfitting,model lacks enough weights to learn patterns from training data
+how does training epoch count relate to underfitting,too few training epochs prevent model from learning data patterns
+why is underfitting the opposite of overfitting,underfitting fails to learn patterns while overfitting memorizes them
+what is high training loss a sign of,high training loss signals model has not learned training data patterns
+what is gradient descent,iterative method to minimize loss by updating weights each step
+how does gradient descent update weights,weights move in direction that reduces loss at each step
+why is gradient descent iterative in deep learning,closed form weight update is not possible for deep models
+what is a gradient in gradient descent,rate of change of loss with respect to each weight
+how does learning rate control gradient descent,learning rate scales the weight update step at each iteration
+why is gradient descent the core training method,gradient provides direction to update weights toward lower loss
+what is the loss surface in gradient descent,map of loss values across all possible weight values
+how does batch size affect gradient descent steps,small batch adds gradient noise and large batch is more stable
+why is a differentiable loss needed for gradient descent,gradient of loss with respect to weights requires differentiable loss
+how does stochastic gradient descent differ from batch,stochastic gradient descent updates weights using single random training sample
+what is backpropagation,method to compute gradients by passing error backward through layers
+how does backpropagation compute gradients,applies chain rule to compute gradient of loss at each layer
+why is backpropagation used in neural network training,backpropagation computes gradients needed to update all weights in model
+what is the chain rule in backpropagation,rule to compute gradient of composed functions layer by layer
+how does backpropagation flow through layers,error gradient passes backward from output layer to input layer
+why is backpropagation efficient for deep models,backpropagation reuses computed gradients across layers to reduce cost
+what is the gradient flow in backpropagation,path of gradient values passing backward through each layer
+how does backpropagation update each weight,each weight gets gradient signal from backward pass through layers
+why is a forward pass needed before backpropagation,forward pass computes outputs and loss needed for gradient computation
+what is the backward pass in backpropagation,pass that computes and sends gradients backward through network layers
+what is a loss function,function that measures error between model output and true label
+how does a loss function guide training,loss function provides gradient signal to update model weights
+why is the loss function differentiable in training,model needs gradient of loss to update weights via backpropagation
+what is mean squared error loss,loss computed as mean of squared differences between output and label
+how does cross entropy loss measure error,loss measures difference between predicted output distribution and true label
+why is lower loss better for a model,lower loss means model output is closer to true labels
+what is the training loss in a model,loss value computed on training data at each training step
+how does loss function shape weight updates,gradient of loss with respect to weights controls update direction
+why is loss used to evaluate training progress,loss value shows how well model outputs match true labels
+what is the test loss of a model,loss value computed on held out test data after training
+what are activation functions,nonlinear functions applied to layer outputs in a neural network
+how does relu activation function work,relu outputs input value if positive and zero if negative
+why is nonlinearity needed in activation functions,nonlinear functions allow network to learn complex nonlinear patterns
+what is sigmoid activation function,function that maps input to output value between zero and one
+how does activation function affect network output,activation function scales and transforms output of each network layer
+why is relu activation preferred in deep networks,relu passes gradient well and allows deep network weights to train
+what is tanh activation function,function that maps input to output between negative one and one
+how does nonlinear activation improve learning,nonlinear function allows each layer to learn complex input patterns
+why is activation function applied at each layer,each layer needs nonlinear function to learn nonlinear patterns
+what is the output of an activation function,transformed value passed to the next layer in the network
+what is regularization,method to reduce overfitting by adding penalty to training loss
+how does l2 regularization penalize weights,l2 regularization adds sum of squared weight values to loss
+why is regularization applied during model training,regularization prevents model from learning noise in training data
+what is l1 regularization,regularization that adds sum of absolute weight values to loss
+how does regularization reduce model complexity,penalty on weights discourages model from learning complex patterns
+why is regularization important for model generalization,regularization reduces overfitting so model generalizes to test data
+what is weight decay in regularization,l2 penalty applied to weights at each gradient descent step
+how does dropout act as regularization in training,dropout randomly removes nodes to prevent overfitting during training
+why is l2 regularization effective at shrinking weights,l2 penalty increases loss for large weights so model reduces them
+what is the penalty term in regularization,term added to loss that penalizes large weight values
+what is a decision tree,tree model that splits data by feature values at each node
+how does a decision tree split data,tree selects feature and threshold that best splits training data
+why is a decision tree easy to interpret,tree structure shows which features split data at each node
+what is a leaf node in a decision tree,final node in tree that outputs the predicted class label
+how does a decision tree predict class labels,input passes down tree branches to reach a leaf label node
+why is a deep decision tree prone to overfitting,deep tree learns specific training data patterns and memorizes labels
+what is depth in a decision tree,count of split layers between root node and leaf nodes
+how does a decision tree use training labels,labels guide which feature split reduces class error most
+why is gini used in decision tree splits,gini measures class impurity to find the best data split
+what is the root node in a decision tree,top node that applies first feature split on input data
+what is a random forest,ensemble of decision trees each trained on random data subsets
+how does random forest reduce overfitting,averaging predictions of many trees reduces overfitting from each tree
+why is random forest more robust than one tree,ensemble reduces variance by combining many random decision trees
+what are the trees in a random forest,multiple decision trees each trained on random training data subsets
+how does random forest predict class labels,each tree predicts and forest outputs the most common label
+why is random data sampling used in random forest,random subsets reduce correlation between trees in the ensemble
+what is bagging in random forest training,training each tree on a random sample of training data
+how does random forest combine tree predictions,forest averages or votes across all tree output predictions
+why is random forest robust to noisy training data,averaging multiple trees reduces the effect of noisy training samples
+what is feature sampling in random forest,each tree split uses a random subset of input features
+what is an svm,model that finds a maximum margin boundary between data classes
+how does svm find the decision boundary,svm maximizes margin between closest training points of each class
+why is margin maximization useful in svm,larger margin between classes leads to better model generalization
+what are support vectors in svm,training data points closest to the decision boundary in svm
+how does the kernel in svm work,kernel maps input data to higher space for linear separation
+why is kernel function used in svm,kernel allows svm to find nonlinear boundaries in input space
+what is the margin in svm,distance between decision boundary and closest data points of each class
+how does svm handle nonlinear input data,kernel maps data to higher space where linear boundary is possible
+why is the support vector critical in svm training,support vectors are the training points that define the decision boundary
+what is the decision boundary in svm,linear boundary that separates input data into two output classes
+what is clustering,method to group similar data points without using labeled examples
+how does k means clustering work,assigns each data point to the nearest cluster center iteratively
+why is clustering used in unsupervised learning,clustering finds hidden group structure in unlabeled training data
+what is a cluster center in k means,mean of all data points currently assigned to that cluster
+how does clustering assign data points to groups,each data point is assigned to the nearest cluster center
+why is cluster count set before k means training,model needs cluster count set before training can begin
+what is within cluster distance in clustering,sum of distances from each data point to its cluster center
+how does clustering improve over training steps,cluster centers update each step to reduce within cluster distance
+why is distance important in clustering,distance between data points determines which cluster each point joins
+what is the output of a clustering model,set of clusters each containing similar input data points
+what is dimensionality reduction,method to reduce feature count while preserving key data patterns
+how does pca reduce input dimensions,pca finds directions of highest variance and projects data onto them
+why is dimensionality reduction used before training,fewer features reduce model training cost and remove redundant inputs
+what is a principal component,direction of maximum variance in the input data feature space
+how does dimensionality reduction preserve data patterns,projection keeps directions in data with highest variance and structure
+why is high feature count a problem in training,many features increase training cost and can reduce model performance
+what is variance in dimensionality reduction,spread of data along each direction in the input feature space
+how does pca compute principal components,pca computes directions of maximum variance from training data matrix
+why is reducing feature count helpful in training,fewer input features reduce weight count and speed up training
+what is the reduced space in dimensionality reduction,lower dimension space that preserves key structure of input data
+what is train test split,dividing data into training set and held out test set
+how does train test split prevent data leakage,test set is kept separate from training data throughout training
+why is test data kept separate from training data,held out test data gives unbiased estimate of model performance
+what is the training set in a data split,data used to train and update model weights during learning
+how does train test split help model evaluation,test set measures how well model performs on unseen data
+why is random split used in train test split,random split prevents ordering in data from biasing model evaluation
+what is the test set in train test split,held out data used to evaluate trained model performance
+how does split ratio affect model training,larger training set gives model more data to learn patterns
+why is test loss a measure of generalization,test data is unseen so test loss estimates true model performance
+what is a held out set in model evaluation,data not used in training used to evaluate model performance
+what is cross validation,method that trains model on multiple data splits to evaluate performance
+how does k fold cross validation work,data splits into k folds and model trains on each rotation
+why is cross validation better than a single split,cross validation reduces variance in model performance estimate
+what is a fold in cross validation,one of k equal data subsets used in cross validation
+how does cross validation use all training data,each fold takes a turn as the held out validation set
+why is cross validation score more reliable,averaging over k folds reduces variance from a single data split
+what is the validation set in cross validation,held out fold used to evaluate model at each rotation
+how does cross validation help hyperparameter tuning,model is evaluated on each fold to compare hyperparameter settings
+why is k fold cross validation widely used,gives stable model performance estimate using all available training data
+what is the mean score in cross validation,average of model performance scores across all k validation folds
+what are hyperparameters,model settings configured before training that control learning behavior
+how does learning rate act as a hyperparameter,learning rate is set before training and controls weight update size
+why is hyperparameter tuning done outside of training,hyperparameters control training dynamics and cannot be updated by gradient descent
+what is batch size as a hyperparameter,hyperparameter setting the count of samples per gradient descent step
+how does hyperparameter tuning improve model performance,testing hyperparameter settings finds values that reduce validation loss
+why is model depth a hyperparameter,layer count is set before training and controls model capacity
+what is dropout rate as a hyperparameter,fraction of nodes randomly set to zero during each training step
+how does grid search tune hyperparameters,grid search trains model on all combinations of hyperparameter values
+why is learning rate a critical hyperparameter,learning rate controls gradient descent step size and training stability
+what is epoch count as a hyperparameter,number of full training passes set before model training begins
+what are embeddings,dense vector representations of discrete tokens learned during model training
+how does an embedding represent a token,each token maps to a dense vector learned from training data
+why is embedding used in neural network training,dense vectors allow model to learn similarity between discrete tokens
+what is embedding dimension,size of the dense vector used to represent each input token
+how does embedding layer learn token vectors,embedding layer weights are updated via gradient descent during training
+why is embedding space useful for token similarity,model learns to map similar tokens to nearby vectors during training
+what is the embedding space,vector space where each token maps to a learned dense vector
+how does embedding reduce input feature space,each token maps from large sparse space to small dense vector
+why is embedding useful for sequence model input,embeddings give neural network a dense input for each token
+what is token similarity in embedding space,distance between embedding vectors reflects learned similarity between tokens
+what is the attention mechanism,method to weight each input token by relevance to output
+how does attention compute weighted output,attention computes weighted sum of input vectors using learned weights
+why is attention useful in sequence models,attention allows model to focus on relevant input tokens for output
+what is a query in attention mechanism,vector used to compute similarity with each input key vector
+how does attention use key and value vectors,key vectors compute weights and value vectors compute weighted output
+why is attention better than recurrent steps,attention can connect any two input positions without recurrent steps
+what is the weight in attention mechanism,scalar value that scales each input vector in attention output
+how does multi head attention extend attention,multiple attention heads each learn different input output patterns
+why is scaled dot product used in attention,scaling prevents gradient from shrinking when key vector dimension is large
+what is self attention in a transformer,each token attends to all other tokens in the same input
+what is a transformer,deep model using attention layers to process input token sequences
+how does a transformer process input tokens,input tokens pass through stacked attention and feed forward layers
+why is transformer better than rnn for sequences,transformer uses attention to connect tokens without recurrent steps
+what are the layers in a transformer,stacked attention and feed forward layers that process input tokens
+how does positional encoding work in transformers,position vectors added to token embeddings to encode sequence order
+why is positional encoding needed in transformers,attention has no order so position encoding gives token sequence information
+what is the encoder in a transformer,transformer layers that compute context representations of input tokens
+how does transformer decoder generate output tokens,decoder uses attention over encoder output to predict each output token
+why is masked attention used in transformer training,masking prevents model from attending to future tokens during training
+what is the feed forward layer in transformer,two weight layers applied to each token after attention layer
+what is a cnn,network using convolutional layers to learn spatial input features
+how does a convolutional layer learn features,filter slides over input and learns spatial patterns from data
+why is cnn well suited for image inputs,convolutional filters detect local spatial patterns in image input data
+what is a filter in a convolutional layer,small weight matrix that slides across input to detect patterns
+how does pooling layer reduce feature map size,pooling takes max or mean over local regions of feature map
+why is weight sharing used in cnn filters,shared filter weights reduce weight count and capture spatial patterns
+what is stride in a convolutional layer,step size that controls how far filter moves across input
+how does depth in cnn improve feature learning,deeper cnn layers learn more complex and abstract input features
+why is padding used in convolutional layers,padding adds zeros to input borders to control output feature size
+what is a feature map in a cnn,output of applying a convolutional filter across the full input
+what is an rnn,network with recurrent layers that pass hidden state across steps
+how does rnn process input sequences,rnn passes hidden state forward at each step in the sequence
+why is rnn used for sequence data,hidden state allows model to use past input context at each step
+what is the hidden state in an rnn,vector passed forward at each step encoding past input information
+how does rnn update hidden state at each step,hidden state is updated using current input and previous hidden state
+why is rnn limited for long input sequences,gradient shrinks over many steps making it hard to learn long patterns
+what is a recurrent layer in an rnn,layer that updates and passes hidden state across sequence steps
+how does rnn learn from sequence data,weights update via backpropagation through each step in the sequence
+why is hidden state important in rnn,hidden state carries past input information to each future sequence step
+what is the output of an rnn at each step,rnn outputs prediction and updated hidden state at each step
+what is an lstm,rnn with gates that control hidden state and memory cell flow
+how does lstm control information flow,input forget and output gates control what memory cell stores
+why is lstm better than simple rnn for sequences,lstm gates prevent gradient from shrinking over long sequence steps
+what is the memory cell in lstm,vector that stores long range information across sequence steps
+how does forget gate work in lstm,forget gate scales memory cell to remove outdated stored information
+why is lstm effective at learning long patterns,memory cell allows gradient to flow across many sequence steps
+what is the input gate in lstm,gate that controls what new input information enters memory cell
+how does lstm output gate work,output gate controls what memory cell information passes to hidden state
+why is lstm preferred over rnn for long sequences,gates allow model to learn which information to keep or discard
+what is the hidden state in lstm,output vector passed to next step encoding current sequence context
+what is dropout,method that randomly sets node outputs to zero during training
+how does dropout work during training,each training step randomly drops a fraction of node outputs to zero
+why is dropout used in neural network training,dropout prevents co-adaptation of nodes and reduces overfitting
+what is dropout rate,fraction of network nodes set to zero at each training step
+how does dropout improve model generalization,random node removal forces model to learn redundant patterns in data
+why is dropout turned off at test time,all nodes are active at test time to use full model capacity
+what is the effect of dropout on training loss,dropout adds noise to training and acts as a regularization method
+how does dropout relate to regularization,dropout reduces overfitting similar to how regularization penalizes weights
+why is high dropout rate harmful to training,too many dropped nodes reduce model capacity to learn patterns
+what is the mask in dropout,random binary vector that sets node outputs to zero each step
+what is batch normalization,method to normalize layer outputs using batch mean and variance
+how does batch normalization normalize outputs,subtracts batch mean and divides by batch variance at each layer
+why is batch normalization used in deep networks,normalization stabilizes layer input distribution and speeds up training
+what is the batch mean in batch normalization,mean of each feature across all samples in the current batch
+how does batch normalization help gradient flow,normalized layer outputs reduce gradient scaling issues across deep layers
+why is batch normalization useful for higher learning rates,stable layer inputs allow model to use larger weight update steps
+what is the variance in batch normalization,spread of each feature value across samples in the current batch
+how does batch normalization reduce covariate shift,normalizing layer outputs keeps input distribution stable during training
+why is batch normalization applied after layer output,normalization before activation keeps inputs to activation function stable
+what are the learned parameters in batch normalization,scale and shift weights learned to restore layer output distribution
+what is the learning rate,scalar that controls size of weight update at each training step
+how does learning rate affect gradient descent,large rate causes large steps and small rate causes slow learning
+why is learning rate a critical training hyperparameter,learning rate controls training stability and how fast model learns
+what is a learning rate scheduler,method that reduces learning rate over training steps or epochs
+how does warmup in learning rate scheduling work,learning rate starts low and gradually increases over early training steps
+why is large learning rate harmful to training,large weight update steps can overshoot low loss regions in training
+what is learning rate decay,gradual reduction of learning rate over training steps or epochs
+how does small learning rate affect training progress,small learning rate slows training and may prevent reaching low loss
+why is cosine schedule used for learning rate,cosine decay smoothly reduces learning rate to improve late training
+what is the optimal learning rate for a model,learning rate that minimizes training loss fastest without causing instability
+what are epochs,full passes through the entire training data set during learning
+how does epoch count affect model training,more epochs allow model more passes to learn from training data
+why is training over more epochs helpful,repeated passes allow model to update weights toward lower loss
+what is one epoch in model training,single full pass through all training data samples during learning
+how does training loss change over epochs,training loss decreases over epochs as model learns from data
+why is training over too many epochs harmful,model can memorize training data if trained over too many epochs
+what is early stopping in epoch based training,training stops when validation loss does not improve over epochs
+how does validation loss guide epoch count,validation loss increasing over epochs signals model is starting to overfit
+why is epoch count set as a hyperparameter,epoch count is chosen before training based on model and data
+what is training progress across epochs,reduction in training loss observed across each full data pass
+what is batch size,count of training samples used per gradient descent update step
+how does batch size affect gradient descent,small batch adds noise to gradients and large batch is more stable
+why is batch size a key training hyperparameter,batch size affects gradient noise training speed and model performance
+what is a mini batch in model training,small random subset of training data used for one weight update
+how does large batch size affect training,large batch reduces gradient noise but needs more memory per step
+why is small batch size noisy for gradient descent,small sample estimate of gradient has high variance across steps
+what is stochastic training with batch size one,each weight update uses a single random training sample
+how does batch size relate to training speed,large batch allows more samples per step but needs more memory
+why is batch size tuned during hyperparameter search,batch size affects both gradient quality and training memory usage
+what is the gradient estimate in a batch,mean gradient across all samples in the current training batch
+what are weights in a model,trainable parameters that scale and transform input values in each layer
+how does gradient descent update model weights,weights move in direction that reduces loss at each training step
+why is weight the core learnable parameter in models,weights control all transformations that model applies to input data
+what is weight initialization in training,setting starting weight values before model training begins
+how does backpropagation compute weight gradients,chain rule passes error backward to compute gradient for each weight
+why is weight initialization important for training,poor initialization can cause gradients to vanish or explode in training
+what is a weight matrix in a neural network,matrix of weights connecting one layer to the next in model
+how does weight sharing work in a cnn,same filter weights are applied at each position across the input
+why is weight updated at each gradient descent step,gradient descent updates weights each step to reduce training loss
+what is weight magnitude in regularization,size of weight values penalized by regularization to reduce overfitting
